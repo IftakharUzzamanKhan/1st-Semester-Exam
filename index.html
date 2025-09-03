@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>API</title>
+  </head>
+  <style>
+    .textDiv {
+      margin-top: 20px;
+      padding: 15px;
+      height: 120px;
+      overflow: hidden;
+    }
+    .apple h2 {
+      display: flex;
+      flex-direction: column;
+      justify-items: center;
+      align-items: center;
+    }
+    .apple img {
+      height: 470px;
+      width: 100%;
+      /* /* padding-left: 10px;
+      padding-right: 10px; */
+      /* padding: 10px 0px 0px 10px; * */
+    }
+    .textDiv h2 {
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+  </style>
+  <body>
+    <div class="h-[100px] w-full bg-[#4C0D0D]"></div>
+    <div class="w-full flex justify-center mt-5">
+      <input
+        id="inputvalues"
+        class="w-1/4 px-4 py-3 text-lg rounded-2xl border border-gray-300 shadow-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+        placeholder="what are you looking"
+        type="text"
+      />
+      <button
+        id="enterButton"
+        onclick="getValuefunction()"
+        class="bg-slate-400 py-4 px-8 rounded-[15px]"
+      >
+        click
+      </button>
+    </div>
+
+    <div id="outputValue" class="grid grid-cols-3 gap-10 mt-[50px] mx-10"></div>
+    <div
+      id="randomApiDatas"
+      class="grid grid-cols-3 gap-10 mt-[50px] mx-10"
+    ></div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
